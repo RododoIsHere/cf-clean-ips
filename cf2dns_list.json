@@ -1,36 +1,36 @@
 {
-    "last_update": "2026-11-29 08:30:41",
-    "last_timestamp": 1795941041,
+    "last_update": "2026-11-29 17:34:52",
+    "last_timestamp": 1795973692,
     "ipv4": [
         {
-            "ip": "104.16.87.178",
+            "ip": "104.18.172.230",
             "operator": "CFY",
             "provider": "hostmonit.com",
-            "created_at": 1795941041
+            "created_at": 1795973692
         },
         {
-            "ip": "104.17.101.214",
+            "ip": "104.17.97.76",
             "operator": "CFY",
             "provider": "hostmonit.com",
-            "created_at": 1795941041
+            "created_at": 1795973692
         },
         {
-            "ip": "162.159.252.184",
+            "ip": "104.18.6.148",
             "operator": "CFY",
             "provider": "hostmonit.com",
-            "created_at": 1795941041
+            "created_at": 1795973692
         },
         {
-            "ip": "104.17.63.66",
+            "ip": "104.19.145.237",
             "operator": "CFY",
             "provider": "hostmonit.com",
-            "created_at": 1795941041
+            "created_at": 1795973692
         },
         {
-            "ip": "104.18.124.79",
+            "ip": "104.18.203.91",
             "operator": "CFY",
             "provider": "hostmonit.com",
-            "created_at": 1795941041
+            "created_at": 1795973692
         },
         {
             "ip": "162.159.128.41",
