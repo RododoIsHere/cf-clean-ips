@@ -1,18 +1,18 @@
-Last Update: 2026-12-25 22:39:42
+Last Update: 2026-12-26 02:50:32
 
 IPv4:
- - 198.41.209.52    CFY    hostmonit.com  1798238382
- - 198.41.208.31    CFY    hostmonit.com  1798238382
- - 198.41.208.110   CFY    hostmonit.com  1798238382
- - 198.41.208.12    CFY    hostmonit.com  1798238382
- - 198.41.208.224   CFY    hostmonit.com  1798238382
- - 104.18.230.252   CFY    hostmonit.com  1798238382
- - 104.18.19.40     CFY    hostmonit.com  1798238382
- - 104.16.65.21     CFY    hostmonit.com  1798238382
- - 104.16.180.101   CFY    hostmonit.com  1798238382
- - 104.16.96.213    CFY    hostmonit.com  1798238382
- - 198.41.209.52    CFY    hostmonit.com  1798238382
- - 198.41.208.31    CFY    hostmonit.com  1798238382
- - 198.41.208.110   CFY    hostmonit.com  1798238382
- - 198.41.208.12    CFY    hostmonit.com  1798238382
- - 198.41.208.224   CFY    hostmonit.com  1798238382
+ - 198.41.209.124   CFY    hostmonit.com  1798253432
+ - 198.41.208.96    CFY    hostmonit.com  1798253432
+ - 198.41.209.158   CFY    hostmonit.com  1798253432
+ - 198.41.209.71    CFY    hostmonit.com  1798253432
+ - 162.159.160.171  CFY    hostmonit.com  1798253432
+ - 104.19.97.18     CFY    hostmonit.com  1798253432
+ - 104.19.49.212    CFY    hostmonit.com  1798253432
+ - 104.19.216.163   CFY    hostmonit.com  1798253432
+ - 104.19.231.218   CFY    hostmonit.com  1798253432
+ - 172.64.86.49     CFY    hostmonit.com  1798253432
+ - 198.41.209.124   CFY    hostmonit.com  1798253432
+ - 198.41.208.96    CFY    hostmonit.com  1798253432
+ - 198.41.209.158   CFY    hostmonit.com  1798253432
+ - 198.41.209.71    CFY    hostmonit.com  1798253432
+ - 162.159.160.171  CFY    hostmonit.com  1798253432
